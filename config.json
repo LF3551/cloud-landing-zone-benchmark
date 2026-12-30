@@ -1,0 +1,16 @@
+{
+  "repos": {
+    "azure_library": ["https://github.com/Azure/Azure-Landing-Zones-Library", "platform/alz/2026.11.0"],
+    "azure_accelerator": ["https://github.com/Azure/alz-terraform-accelerator", "v17.7.0"],
+    "azure_builtin": ["https://github.com/Azure/azure-policy", "f00a11fea9d0ed9db48f9eed7d1fa04ff7a9810e"],
+    "aws_config": ["https://github.com/aws/lza-universal-configuration", "v1.4.1"],
+    "google_foundation": ["https://github.com/terraform-google-modules/terraform-example-foundation", "v8.0.0"]
+  },
+  "hours_per_month": 730,
+  "azure_regions": ["eastus", "germanywestcentral"],
+  "fixed_prices": {
+    "azure_ddos_network_protection_month": {"usd": 2944, "source": "https://azure.github.io/Azure-Landing-Zones/accelerator/starter-terraform/scenarios/"},
+    "google_ncc_vpc_spoke_hour": {"usd": 0.10, "source": "https://cloud.google.com/network-connectivity/docs/network-connectivity-center/pricing"},
+    "google_psc_google_apis_hour": {"usd": 0.01, "source": "https://cloud.google.com/vpc/pricing"}
+  }
+}
